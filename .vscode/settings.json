@@ -1,0 +1,5 @@
+{
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "maven.executable.preferMavenWrapper": false,
+    "java.jdt.ls.vmargs": "-Xmx1G"
+}
